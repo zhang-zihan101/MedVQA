@@ -56,7 +56,6 @@
 | 2023 |    LLaVA    |    Arxiv    |         50%(open)、65.07%(closed)          |         78.18%(open)、63.22%(closed)         | 7.74%(open)、63.20%(closed)  | LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day |        https://arxiv.org/pdf/2306.00890         |
 | 2023 |  LLaVA-Med  |    Arxiv    |        61.52%(open)、84.19%(closed)        |         83.08%(open)、85.34%(closed)         | 37.95%(open)、91.21%(closed) | LLaVA-Med: Training a Large Language-and-Vision Assistant for Biomedicine in One Day |        https://arxiv.org/pdf/2306.00890         |
 | 2023 | MiniGPT-v2  |    Arxiv    |               66.10%（avg）                |                      --                      |              --              | MiniGPT-v2: large language model as a unified interface for vision-language multi-task learning |        https://arxiv.org/abs/2310.09478         |
-| 2023 |   GPT-4v    |   OpenAI    |               58.47%（avg）                |                      --                      |              --              |                              --                              | https://cdn.openai.com/contributions/gpt-4v.pdf |
 
 
 
