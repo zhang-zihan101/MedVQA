@@ -2,8 +2,6 @@
 
 [TOC]
 
-
-
 # 2.Paper List
 
 ## 2.1.Datasets & Benchmarks
@@ -68,6 +66,14 @@
 
 
 ### 2.2.2. Robustness model
+
+#### 2.2.2.1 YEAR 2026
+
+| Year |        Model        | Publication | VQA-RAD | VQA-CP v1 | VQA-CP v2 | SLAKE-CP |                            Title                             |                             Link                             |
+| :--: | :-----------------: | :---------: | :-----: | :-------: | :-------: | :------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
+| 2026 | DSI（Base is UpDn） |  ELSEVIER   |   --    |   49.71   |   45.85   |  37.61   | Dual-space intervention for mitigating bias in robust visual question answering | https://www.sciencedirect.com/science/article/abs/pii/S0957417426002599 |
+
+
 
 #### 2.2.2.1 YEAR 2025
 
